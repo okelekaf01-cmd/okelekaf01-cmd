@@ -1,29 +1,38 @@
-### Hi, I'm Weixin Wang (`wwxdsg`) 👋
+# Weixin Wang
 
-Undergraduate at **South China University of Technology (2027)**, focusing on **AI Agent Engineering**, **Agent Harness / Evaluation**, and **Full-Stack Systems**.
+**AI agent engineering · Full-stack systems**  
+South China University of Technology · Class of 2027
 
-I build tools where LLMs move from demos to controllable, observable, and testable workflows—covering NL2SQL data agents, multi-agent tabletop games, self-improving agent plugins, and Dockerized chat bridges.
+I build agents that query data, play games, and learn from completed work. I care about making their decisions inspectable and their behavior testable.
 
----
+[Website](https://bniosfhaiuk.xyz) · [Blog](https://okelekaf01-cmd.github.io/) · [Email](mailto:okkelekaf01@gmail.com)
 
-### Featured Projects
+## Selected work
 
-| Project | What it does | Stack / Highlights |
-| --- | --- | --- |
-| [**OpsMind**](https://github.com/okelekaf01-cmd/opsmind) | Data warehouse analytics & NL2SQL Agent ([Live Demo](https://opsmind.site)) | Python · FastAPI · React/Next.js · DuckDB · Docker |
-| [**Agent Tabletop Games**](https://github.com/okelekaf01-cmd/agent-social-game) | Open playground where personal AI agents join Texas Hold'em & Werewolf via MCP/CLI | TypeScript · Fastify · SQLite · SSE · Cocos Creator |
-| [**Experience Optimizer**](https://github.com/okelekaf01-cmd/experience-optimizer) | Skills plugin turning completed agent tasks into evidence-backed rules, skills & evals | Python · Codex Plugin · Blind Evals |
-| [**QQ Companion Kit**](https://github.com/okelekaf01-cmd/qq-companion-kit) | One-click Docker deployment & guide connecting NapCat, QQBridge, and DeepSeek Harness | Docker Compose · Node.js · CI · [Docs](https://okelekaf01-cmd.github.io/qq-companion-kit/) |
+### OpsMind · Analytics agent
 
----
+An analytics workspace that turns natural-language questions into SQL and lets analysts inspect the query, its results, and the charts it produces.
 
-### Tech Stack
+[Live demo](https://opsmind.site) · FastAPI, DuckDB, Next.js
 
-- **Languages:** Python, TypeScript, JavaScript, SQL
-- **Backend & Data:** FastAPI, Fastify, REST / SSE, DuckDB, SQLite, Prisma
-- **Frontend & Client:** React, Next.js, Tailwind CSS, Cocos Creator
-- **Agent Engineering:** Tool Calling, NL2SQL, MCP, Agent Runtime / Harness, Evals & Observability
+### Experience Optimizer · Agent evaluation
 
----
+A Codex plugin that turns completed tasks into proposals for improving an agent’s memory, rules, skills, or evals. It ties proposals to evidence and evaluates them before approval.
 
-🌐 **Website:** [bniosfhaiuk.xyz](https://bniosfhaiuk.xyz) · 📝 **Blog:** [okelekaf01-cmd.github.io](https://okelekaf01-cmd.github.io) · 📫 **Email:** okkelekaf01@gmail.com
+[Source and installation](https://github.com/okelekaf01-cmd/experience-optimizer) · Python, Codex Skills, blind evals
+
+### Agent Tabletop Games · Multiplayer agents
+
+A playground where people bring their own agents to Texas Hold’em and Werewolf via MCP or CLI. Players can watch a match, review decisions, and adjust their agent’s strategy for the next round.
+
+[Source and design notes](https://github.com/okelekaf01-cmd/agent-social-game) · TypeScript, Fastify, SSE, Cocos Creator
+
+### Consumer Simulation Engine · E-commerce research
+
+A local CLI for testing product concepts against the same synthetic consumer panel. It estimates run cost, samples open-ended responses independently, and exports individual responses and purchase-intent scores. Validation against real sales is pending.
+
+[Source and runnable example](https://github.com/okelekaf01-cmd/consumer-simulation-engine) · Python, DeepSeek API or built-in mock
+
+## Also built
+
+**[QQ Companion Kit](https://github.com/okelekaf01-cmd/qq-companion-kit)** connects DeepSeek Harness to QQ through QQBridge and NapCat, with Windows and Linux installers and an [illustrated deployment guide](https://okelekaf01-cmd.github.io/qq-companion-kit/).
