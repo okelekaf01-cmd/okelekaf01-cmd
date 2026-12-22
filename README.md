@@ -13,7 +13,7 @@ I build agents that query data, play games, and learn from completed work. I car
 
 An analytics workspace that turns natural-language questions into SQL and lets analysts inspect the query, its results, and the charts it produces.
 
-[Live demo](https://opsmind.site) · FastAPI, DuckDB, Next.js
+[Source](https://github.com/okelekaf01-cmd/opsmind) · [Live demo](https://opsmind.site) · FastAPI, DuckDB, Next.js
 
 ### Experience Optimizer · Agent evaluation
 
